@@ -90,16 +90,17 @@
         }
       ],
       "title": "Cén fáth a bheith linn?",
-      "item1": "<strong>Meaitseáil ar eolas na réalteolaíochta</strong> — ceangail ag úsáid do chairt bhreithe.",
-      "item2": "<strong>Sceidealú cliste crios ama</strong> — déanaimid tiontuithe UTC duitse.",
-      "item3": "<strong>Cumarsáid dhíreach trí Jitsi</strong> — téacs/fuaim/físeán; ní stóráiltear ná taifeadtar aon rud ar SoulTribe.chat.",
-      "item4": "<strong>Nasc éasca le páirt a ghlacadh</strong> — seomra príobháideach Jitsi do chruinnithe deimhnithe; cairdiúil don phríobháideachas, gan suiteáil deisce.",
-      "item5": "<strong>Comhéadan íostach, dírithe</strong> — deartha do chomhráite bríocha."
+      "item1": "Meaitseáil ar eolas na réalteolaíochta — ceangail ag úsáid do chairt bhreithe.",
+      "item2": "Sceidealú cliste crios ama — déanaimid tiontuithe UTC duitse.",
+      "item3": "Cumarsáid dhíreach trí Jitsi — téacs/fuaim/físeán; ní stóráiltear ná taifeadtar aon rud ar SoulTribe.chat.",
+      "item4": "Nasc éasca le páirt a ghlacadh — seomra príobháideach Jitsi do chruinnithe deimhnithe; cairdiúil don phríobháideachas, gan suiteáil deisce.",
+      "item5": "Comhéadan íostach, dírithe — deartha do chomhráite bríocha."
     },
     "hero": {
       "cta": "Tosaigh do thuras",
       "subtitle": "Déan ceangal le daoine a roinneann do luachanna, do chuid spéiseanna agus do chuid paisean. Le chéile, is féidir linn naisc bhríocha a chruthú a mhaireann.",
-      "title": "Bí linn sa phobal dhomhanda"
+      "title": "Bí linn sa phobal dhomhanda",
+      "learn_more": "Faigh amach fís SoulTribe →"
     },
     "howItWorks": {
       "steps": [
@@ -129,18 +130,18 @@
     "page_title": "SoulTribe.chat – Faigh Do Threibh Anama",
     "how": {
       "title": "Conas a Oibríonn Sé",
-      "step1": "<strong>Cruthaigh Do Phróifíl</strong> — cuir dáta, am agus áit bhreithe leis chun do léarscáil anama uathúil a ghiniúint.",
-      "step2": "<strong>Aimsigh Do Mheaitseálacha</strong> — leagaimid béim ar naisc bunaithe ar chomhoiriúnacht agus ar athshondas.",
-      "step3": "<strong>Tosaigh an Comhrá</strong> — tabhair cuireadh do mheaitseálacha le haghaidh comhrá; sábháilte agus príobháideach ó thús.",
-      "step4": "<strong>Buail le Chéile (Roghnach)</strong> — sceidealigh glao Jitsi nó cruinniú duine le duine le toiliú frithpháirteach."
+      "step1": "Cruthaigh Do Phróifíl — cuir dáta, am agus áit bhreithe leis chun do léarscáil anama uathúil a ghiniúint.",
+      "step2": "Aimsigh Do Mheaitseálacha — leagaimid béim ar naisc bunaithe ar chomhoiriúnacht agus ar athshondas.",
+      "step3": "Tosaigh an Comhrá — tabhair cuireadh do mheaitseálacha le haghaidh comhrá; sábháilte agus príobháideach ó thús.",
+      "step4": "Buail le Chéile (Roghnach) — sceidealigh glao Jitsi nó cruinniú duine le duine le toiliú frithpháirteach."
     },
     "getting_started": {
       "title": "Ag Tosú",
-      "step1": "<strong>Cruthaigh do chuntas</strong> — níl logáil isteach sóisialta de dhíth.",
-      "step2": "<strong>Comhlánaigh do phróifíl</strong> — cuir sonraí breithe leis; tá am thart inghlactha.",
-      "step3": "<strong>Socraigh d’infhaighteacht</strong> — mol sliotáin ama áitiúla; déanaimid UTC.",
-      "step4": "<strong>Aimsigh meaitseálacha</strong> — breathnaigh ar mholtaí bunaithe ar athshondas.",
-      "step5": "<strong>Seol comhrá & bualadh le chéile más mian leat</strong> — fan san aip; sceideal nuair a bhíonn tú réidh."
+      "step1": "Cruthaigh do chuntas — níl logáil isteach sóisialta de dhíth.",
+      "step2": "Comhlánaigh do phróifíl — cuir sonraí breithe leis; tá am thart inghlactha.",
+      "step3": "Socraigh d’infhaighteacht — mol sliotáin ama áitiúla; déanaimid UTC.",
+      "step4": "Aimsigh meaitseálacha — breathnaigh ar mholtaí bunaithe ar athshondas.",
+      "step5": "Seol comhrá & bualadh le chéile más mian leat — fan san aip; sceideal nuair a bhíonn tú réidh."
     },
     "matching": {
       "title": "Conas a Oibríonn Meaitseáil (Leagan Gearr)",
@@ -155,7 +156,14 @@
     "next": {
       "title": "Na Chéad Chéimeanna",
       "go_dashboard": "Téigh chuig an Deasc",
-      "login_register": "Logáil Isteach / Cláraigh"
+      "login_register": "Logáil Isteach / Cláraigh",
+      "step1": "Cruthaigh cuntas",
+      "step2": "Líon isteach do phróifíl",
+      "step3": "Cruthaigh sliotán ama",
+      "step4": "Bí ag faire ar mheaitseálacha",
+      "step5": "Mol nó deimhnigh cruinniú",
+      "step6": "Glac páirt sa chomhrá Jitsi",
+      "read_more": "Léigh an treoir mhionsonraithe →"
     },
     "global": {
       "title": "Pobal Domhanda, Am Áitiúil",
@@ -404,6 +412,70 @@
       "text": "Bain sult as nascadh le daoine eile ar do bhealach féin agus ar do luas féin."
     }
   },
+  "nextStepsGuide": {
+    "page_title": "Treoir mhionsonraithe do na chéad chéimeanna",
+    "title": "Treoir mhionsonraithe do na chéad chéimeanna",
+    "intro": "Leathnaíonn an treoir seo na céimeanna ón leathanach tuirlingthe agus treoraíonn sí tú trí gach gníomh le leideanna agus naisc.",
+    "steps": {
+      "step1": {
+        "heading": "Cruthaigh cuntas",
+        "description": "Cláraigh le do sheoladh ríomhphoist chun rochtain a fháil ar an deasc agus ar do phróifíl. Ní gá logáil sóisialta a úsáid.",
+        "bullets": {
+          "item1": "Úsáid ríomhphost bailí; rachaidh na naisc fíoraithe in éag i ndiaidh 24 uair an chloig.",
+          "item2": "Nuair a dheimhnítear é, atreorófar tú chuig an leathanach logála isteach."
+        },
+        "link": "Téigh go Logáil Isteach / Cláraigh"
+      },
+      "step2": {
+        "heading": "Líon isteach do phróifíl",
+        "description": "Cuir sonraí breithe leis chun an mheaitseáil bunaithe ar athshondas a chumasú. Glacfar le ham thart; feabhsaíonn cruinneas na torthaí.",
+        "bullets": {
+          "item1": "Cuir dáta, am agus áit bhreithe isteach. Mura bhfuil am cruinn agat, roghnaigh meastachán.",
+          "item2": "Scríobh forbhreathnú gairid a léiríonn do chuid spéiseanna agus d’intinn. Bí soiléir agus fíor."
+        },
+        "callout": "Leid: Aimsítear crios ama do phróifíle go huathoibríoch; is féidir leat é a sheiceáil ar an deasc.",
+        "link": "Cuir an próifíl in eagar"
+      },
+      "step3": {
+        "heading": "Cruthaigh sliotán ama",
+        "description": "Cuir sliotán amháin nó níos mó ar fáil nuair a bheadh tú sásta nascadh. Sábhálaimid d’am logánta agus tiontaímid go UTC é le haghaidh sceidealaithe.",
+        "bullets": {
+          "item1": "Roghnaigh am tosaigh i do chrios ama agus socraigh fad (m.sh. 1–3 uair).",
+          "item2": "Méadaíonn sliotáin ar laethanta éagsúla an seans go bhfaighfear meaitseáil go sciobtha."
+        },
+        "callout": "Criosanna ama faoi smacht: tiontaímid go huathoibríoch idir am logánta agus UTC (<span class=\"mono\">UTC±HH:MM</span>).",
+        "link": "Oscail an deasc"
+      },
+      "step4": {
+        "heading": "Coinnigh súil ar mheaitseálacha",
+        "description": "Scrúdaigh na meaitseálacha molta bunaithe ar athshondas. Léigh nótaí comhoiriúnachta agus spéiseanna comhroinnte.",
+        "bullets": {
+          "item1": "Tagann moltaí nua chun solais nuair atá do phróifíl agus do shliotáin gníomhach.",
+          "item2": "Úsáid scagairí agus nótaí chun cuimhneamh cé leis ar mhaith leat dul i dteagmháil."
+        },
+        "callout": "Príobháideachas ar dtús: is tusa a shocraíonn cathain agus conas a nascann tú."
+      },
+      "step5": {
+        "heading": "Mol nó deimhnigh cruinniú",
+        "description": "Nuair a bhíonn suim ann ón dá thaobh, mol am laistigh de na sliotáin forluiteacha nó glac le moladh do mheaitseála.",
+        "bullets": {
+          "item1": "Seol cuireadh cairdiúil, soiléir. Tabhair ceann nó dhá rogha ama.",
+          "item2": "Deimhnigh an plean sa chomhrá agus bog chuig glao nuair atá sibh beirt réidh."
+        },
+        "callout": "Toiliú agus compord: gluais ar do luas féin. Tá sé ceart go leor fanacht le comhrá téacs amháin más fearr leat."
+      },
+      "step6": {
+        "heading": "Glac páirt sa chomhrá Jitsi",
+        "description": "Úsáid Jitsi le haghaidh guth nó físeán roghnach. Tacaítear le brabhsálaithe deisce (Firefox, Chrome); tá an comhrá téacs ar fáil i gcónaí.",
+        "bullets": {
+          "item1": "Tástáil do mhicreafón/camara nó fág iad múchta agus úsáid téacs amháin.",
+          "item2": "Roghnaigh na gléasanna cearta leis an tsaighead bheag in aice leis na deilbhíní."
+        },
+        "link": "Léigh an treoir thapa Jitsi"
+      }
+    },
+    "closing": "Bain taitneamh as nascadh ar an mbealach is fearr duit."
+  },
   "imprintPage": {
     "contact_name": "Andreas Michael Fleckl",
     "address_line1": "Johnstrassse 7/6",
@@ -420,15 +492,5 @@
     "summary_item3": "Data is never sold.",
     "contact_note": "For questions or requests related to privacy, please contact support.",
     "image_alt": "Privacy & Safety"
-  },
-  "termsPage": {
-    "title": "Terms of Service",
-    "intro": "These Terms of Service (\"Terms\") govern your use of SoulTribe.chat. By accessing or using the site, you agree to be bound by these Terms.",
-    "summary_heading": "Summary",
-    "summary_item1": "Be respectful. No abusive or illegal content.",
-    "summary_item2": "You must be at least 18 years old to register.",
-    "summary_item3": "We may update the service and these Terms from time to time.",
-    "contact_note": "For questions, please contact support.",
-    "image_alt": "Terms"
   }
 }
